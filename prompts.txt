@@ -1,0 +1,11 @@
+Create a Playwright Python starter template for opening ekantipur.com
+
+How to click elements using href selectors in Playwright
+
+How to  extract optional fields using query_selector
+
+How to handle popup advertisements in Playwright
+
+How to save JSON using ensure_ascii=False in Python
+
+How to extract image URLs from lazy loaded images in Playwright

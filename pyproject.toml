@@ -1,0 +1,12 @@
+[project]
+name = "ekantipur-scraper"
+version = "0.1.0"
+description = "Playwright-based scraper for extracting entertainment news and cartoon data from eKantipur"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Manish Harsha Bajracharya" }
+]
+dependencies = [
+    "playwright>=1.59.0",
+]

@@ -1,0 +1,13 @@
+Article card container:
+div.category
+
+Title selector:
+h2 a
+
+Author selector:
+div.author-name a
+
+Image selector:
+div.category-image img
+
+<a href="https://ekantipur.com/cartoon">
